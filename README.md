@@ -2,13 +2,11 @@
 
 zh-CN (Native) / en-unknown / x-cat
 
-退役高三学生，目前全面开摆中。
+目前全面开摆中。
 
 [请给我钱](https://sponsor.imken.moe/)
 
 [Website (zh-CN/en-?)](https://imken.moe/) | [Blog (zh-CN)](https://blog.imken.moe/)
-
-![GitHub Readme Status](https://github-readme-stats.vercel.app/api?show_icons=true&username=immccn123&theme=light)
 
 GPG signing key:
 
